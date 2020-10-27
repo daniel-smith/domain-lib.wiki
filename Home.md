@@ -6,4 +6,4 @@ This library is intented to be a set of patterns and tools for use in projects t
 * Allow the domain layer to be kept clean of concerns that don't belong there.
 * Avoid opinionated and limiting framework-esque design decisions such as concrete inheritance.
 
-If you are new to domain-lib, please see the _Getting Started_ guide.
+If you are new to domain-lib, please see the [Getting Started](https://github.com/daniel-smith/domain-lib/wiki/Getting-Started) guide.
